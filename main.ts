@@ -1,6 +1,7 @@
 // SOL Tomorrow: one exact call, one catalyst. Deeply negative perp
 // funding means shorts pay to hold a crowded trade; steady spot-ETF
 // buying is the flow that forces them to cover through the high.
+// Finisher pass: keep the single sentence and its named levels intact.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
